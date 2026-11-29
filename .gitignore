@@ -1,0 +1,5 @@
+.idea/
+*.env
+application-local.properties
+Backend/target/
+Frontend/node_modules/
