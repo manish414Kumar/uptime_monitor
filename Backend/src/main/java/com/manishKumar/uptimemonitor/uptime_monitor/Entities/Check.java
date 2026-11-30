@@ -21,6 +21,9 @@ public class Check {
     @Column(name = "status_code")
     private Integer statusCode;
 
+    @Column(name = "error_type", length = 20)
+    private String errorType;
+
     @Column(name = "response_time_ms")
     private Long responseTimeMs;
 

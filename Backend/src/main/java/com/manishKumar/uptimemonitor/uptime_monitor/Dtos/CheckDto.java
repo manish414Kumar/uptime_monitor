@@ -14,6 +14,7 @@ import java.time.LocalDateTime;
 public class CheckDto {
     private Long id;
     private Integer statusCode;
+    private String errorType;
     private Long responseTimeMs;
     private Boolean isUp;
     private LocalDateTime checkedAt;
